@@ -1,0 +1,1 @@
+g++ tipoitem.cpp tipocelula.cpp fila.h fila-arranjo.cpp fila-encadeada.cpp pilha.h pilha-arranjo.cpp main.cpp -o main 
